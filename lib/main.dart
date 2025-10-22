@@ -11,7 +11,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'AERIS - Aligned Energetic Resonance Intelligence System',
+      title: 'AERIS v1.0 - Aligned Energetic Resonance Intelligence System',
       theme: ThemeData(
         // This is the theme of your application.
         //
@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Hello AERIS'),
+      home: const MyHomePage(title: 'Hello AERIS v1.0'),
     );
   }
 }
